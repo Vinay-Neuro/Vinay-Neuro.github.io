@@ -2,8 +2,8 @@
 title: Brunel networks
 date: 2026-09-07
 draft: false
+url: /concepts/brunel-networks/
 aliases:
-  - /concepts/brunel-networks/
   - /brunel-networks.html
   - /brunel-playground.html
 ---

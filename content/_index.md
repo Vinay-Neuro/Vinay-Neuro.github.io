@@ -2,7 +2,7 @@
 title: "Vinay Suresh | Neuroscience"
 description: "Notes on the brain, medicine, research, and questions I'm still exploring."
 hero:
-  title: "I like understanding how things work."
+  title: "From brain activity to cognition, sentience and intelligence."
   intro: "I'm a physician and PhD researcher in Systems Neuroscience in Germany, with medical training in India and an MSc in Clinical Neuroscience from Oxford. This is my personal blog about the questions, ideas, and experiences that keep me curious about the brain, medicine, and technology."
   image: "/images/vinay-oxford.jpg"
   imageAlt: "Vinay Suresh in academic dress outside an Oxford college building."

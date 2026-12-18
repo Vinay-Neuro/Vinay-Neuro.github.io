@@ -9,7 +9,7 @@ theme = 'black-and-light'
 
 [menus]
   [[menus.main]]
-    name = "Concepts"
+    name = "Concepts/Notes"
     pageRef = "/concepts"
     weight = 20
 
