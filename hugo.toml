@@ -30,7 +30,7 @@ theme = 'black-and-light'
 
   [[menus.main]]
     name = "Talks"
-    pageRef = "/oxford-talk-reviews"
+    pageRef = "/talks"
     weight = 50
 
   [[menus.main]]
@@ -42,3 +42,13 @@ theme = 'black-and-light'
     name = "About"
     pageRef = "/about"
     weight = 70
+
+  [[menus.main]]
+    name = "My Tools"
+    pageRef = "/my-tools"
+    weight = 80
+
+  [[menus.main]]
+    name = "My Papers"
+    pageRef = "/my-papers"
+    weight = 90

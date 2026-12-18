@@ -2,8 +2,12 @@
 title: Brunel networks
 date: 2026-09-07
 draft: false
+aliases:
+  - /concepts/brunel-networks/
+  - /brunel-networks.html
+  - /brunel-playground.html
 ---
-These are working notes from the summer school on **Advanced tools for data analyses in neuroscience**, and from the summer-school project I worked on with **Julie and Ebru, supervised by Dr. Jyotika Bahuguna**. 
+These are working notes from the summer school on **Advanced tools for data analyses in neuroscience**, and from the summer-school project I worked on with **Julie and Ebru, supervised by Dr. Jyotika Bahuguna**.
 
 ## 1. Starting with a LIF neuron
 
@@ -59,17 +63,15 @@ $$
 A rough sketch:
 
 ```text
-                      Poisson drive
-                           |
-                           v
-               +-----------------------+
-|  |
-           +-------+               +-------+
-| E | --------------> | I |
-| 2000 | <-------------- | 500 |
-           +-------+               +-------+
-              \                       /
-               \_____ recurrent _____/
+                         Poisson drive
+                              |
+                              v
+             +----------------------------+
+             |       Recurrent E/I        |
+             |     network (2,500 cells)  |
+             +----------------------------+
+                  ^                  |
+                  +---- feedback -----+
 ```
 
 Both recurrent activity and stochastic external bombardment therefore contribute to the fluctuations seen by a neuron.
