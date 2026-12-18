@@ -4,7 +4,7 @@ description: "Neuroscience, computation, and the questions between them."
 hero:
   eyebrow: "NEUROSCIENCE / COMPUTATION / CURIOSITY"
   title: "How does the brain turn activity into thought?"
-  intro: "I'm Vinay Suresh. I work across computational and experimental neuroscience, exploring how neural systems represent information and how models and measurements can make those questions clearer."
+  intro: "I'm a physician and PhD researcher in Systems Neuroscience in Germany, with medical training in India and an MSc in Clinical Neuroscience from Oxford. This is my personal blog about the questions, ideas, and experiences that keep me curious about the brain, medicine, and technology."
   image: "/images/vinay-oxford.jpg"
   imageAlt: "Vinay Suresh in academic dress outside an Oxford college building."
   caption: "Oxford — a milestone, and a starting point."
