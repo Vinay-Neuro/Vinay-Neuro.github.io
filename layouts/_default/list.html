@@ -1,10 +1,13 @@
 {{ partial "header.html" . }}
 
-<section id=content>
-  <h1>{{ if .Params.heading }} {{ .Params.heading }} {{ else }} {{ .Title }} {{ end }}</h1>
-  <div class="entry-content">
+<main class="content-main list-page">
+  <header class="content-heading">
+    <h1>{{ if .Params.heading }}{{ .Params.heading }}{{ else }}{{ .Title }}{{ end }}</h1>
+    {{ with .Description }}<p class="content-intro">{{ . }}</p>{{ end }}
+  </header>
+  <div class="content-body entry-content">
     {{ .Content }}
   </div>
-</section>
+</main>
 
 {{ partial "footer.html" . }}

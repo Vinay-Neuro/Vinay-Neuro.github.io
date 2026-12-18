@@ -3,31 +3,27 @@
 <main class="home-main">
   <section class="home-hero">
     <div class="home-hero-copy">
-      <p class="eyebrow">{{ .Params.hero.eyebrow }}</p>
       <h1>{{ .Params.hero.title }}</h1>
       <p class="home-lead">{{ .Params.hero.intro }}</p>
       <div class="home-actions">
-        <a class="button button-primary" href="/concepts/notes/">Explore the notes</a>
-        <a class="button button-quiet" href="/my-tools/">See what I'm building</a>
+        <a class="button button-primary" href="/concepts/notes/">Browse my notes</a>
+        <a class="button button-quiet" href="/my-tools/">Things I'm building</a>
       </div>
-      <p class="home-signature">Neuroscience, computation, and the questions between them.</p>
     </div>
 
     <figure class="home-portrait">
       <img src="{{ .Params.hero.image }}" alt="{{ .Params.hero.imageAlt }}" fetchpriority="high">
-      <figcaption>{{ .Params.hero.caption }}</figcaption>
     </figure>
   </section>
 
   <section class="home-section home-interests">
     <div class="section-heading">
-      <p class="eyebrow">HIGHER COGNITIVE PROCESSES</p>
-      <h2>Memory, awareness, and sentience.</h2>
+      <p class="eyebrow">Things I'm interested in</p>
+      <h2>What we remember, perceive, and decide.</h2>
     </div>
     <div class="interest-grid">
       {{ range .Params.interests }}
         <article class="interest-card">
-          <span class="interest-index">{{ .number }}</span>
           <h3>{{ .title }}</h3>
           <p>{{ .description }}</p>
         </article>
@@ -37,7 +33,6 @@
 
   <section class="home-section home-research">
     <div class="section-heading">
-      <p class="eyebrow">MY PhD</p>
       <h2>{{ .Params.research.title }}</h2>
     </div>
     <div class="research-copy">
@@ -54,10 +49,11 @@
         </figcaption>
       </figure>
       <div class="thesis-recognition">
-        <p class="eyebrow">OXFORD MSc THESIS</p>
-        <h3>{{ .Params.research.thesis.title }}</h3>
-        <p>{{ .Params.research.thesis.recognition }}</p>
-        <a href="{{ .Params.research.thesis.link }}" target="_blank" rel="noopener noreferrer">Read the Oxford announcement <span aria-hidden="true">↗</span></a>
+        <blockquote class="award-quote">
+          <p>“{{ .Params.research.thesis.quote }}”</p>
+          <cite><a href="{{ .Params.research.thesis.link }}" target="_blank" rel="noopener noreferrer">Oxford NDCN announcement, Class of 2025–26</a></cite>
+        </blockquote>
+        <p class="thesis-distinction">{{ .Params.research.thesis.distinction }}</p>
       </div>
     </div>
   </section>

@@ -5,15 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="referrer" content="no-referrer">
     <meta name="description" content="{{ .Description | default .Site.Params.Description }}">
-    <meta name="theme-color" content="#f6f5f1">
+    <meta name="theme-color" content="#f5f3ed">
 
     {{ if not .Site.Params.disableWebFonts }}
-      <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,500,600,700|Old+Standard+TT:400,700&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     {{ end }}
 
     <title>{{ if .IsHome }}{{ .Title }}{{ else if .Params.heading }}{{ .Params.heading }}{{ else }}{{ .Title }}{{ end }}</title>
     <link rel="canonical" href="{{ .Permalink }}">
-    {{ partial "styles.html" . }}
     <link rel="stylesheet" href="/css/site.css">
 
     {{ range .AlternativeOutputFormats -}}
@@ -21,7 +20,7 @@
     {{ end -}}
   </head>
 
-  <body class="{{ if .IsHome }}home-page{{ else if eq .Section "my-tools" }}tools-page{{ end }}">
+  <body class="{{ if .IsHome }}home-page{{ else if eq .Section "my-tools" }}tools-page{{ else }}content-page{{ end }}">
     <header class="site-header">
       <div class="site-header-inner">
         <a class="site-brand" href="/" aria-label="{{ .Site.Title }} home">
@@ -31,7 +30,11 @@
         <nav class="site-nav" aria-label="Main navigation">
           <ul>
             {{ range .Site.Menus.main }}
-              <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+              <li>
+                <a href="{{ .URL }}" {{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}aria-current="page"{{ end }}>
+                  {{ .Name }}
+                </a>
+              </li>
             {{ end }}
           </ul>
         </nav>

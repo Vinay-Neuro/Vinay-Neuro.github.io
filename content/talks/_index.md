@@ -2,4 +2,4 @@
 title: "Talks"
 ---
 
-Talk notes and related material will be added here.
+Notes from talks and lectures, along with the ideas I want to carry forward.

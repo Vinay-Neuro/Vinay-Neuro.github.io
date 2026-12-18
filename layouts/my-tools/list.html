@@ -2,7 +2,6 @@
 
 <main class="tools-main">
   <header class="tools-heading">
-    <p class="eyebrow">SOFTWARE / EXPERIMENTS / IDEAS</p>
     <h1>{{ .Title }}</h1>
     <p>{{ .Description }}</p>
   </header>
@@ -28,18 +27,18 @@
 
           <div class="tool-details">
             <section>
-              <p class="eyebrow">THE MOTIVATION</p>
-              <h3>It began with a network in Strasbourg.</h3>
+              <p class="eyebrow">Where it started</p>
+              <h3>A network project in Strasbourg.</h3>
               {{ .motivation | markdownify }}
             </section>
             <section>
-              <p class="eyebrow">THE IDEA</p>
-              <h3>Keep the model visible.</h3>
+              <p class="eyebrow">What it lets me explore</p>
+              <h3>Build a network, then follow its activity.</h3>
               {{ .howItWorks | markdownify }}
             </section>
           </div>
           <aside class="tool-perspective">
-            <p class="eyebrow">A PERSONAL PERSPECTIVE</p>
+            <p class="eyebrow">Why it matters to me</p>
             {{ .perspective | markdownify }}
           </aside>
           <p class="tool-caveat">{{ .caveat }}</p>

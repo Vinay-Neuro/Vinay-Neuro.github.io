@@ -1,9 +1,9 @@
 ---
-title: "My Tools"
-description: "A small collection of software for building, inspecting, and exploring neuroscience models."
+title: "Tools I'm building"
+description: "Small software experiments for building, inspecting, and exploring neuroscience models."
 tools:
   - name: "SpikeNet Lab"
-    category: "OPEN-SOURCE / COMPUTATIONAL NEUROSCIENCE"
+    category: "An open-source computational neuroscience tool"
     summary: "An interactive, graph-driven environment for building and analysing spiking neural networks. Sketch populations, synapses, inputs, and monitors, then run the network through Brian2."
     url: "https://github.com/Vinay-Neuro/spikenet-lab"
     image: "/images/spikenet-strasbourg.jpg"
