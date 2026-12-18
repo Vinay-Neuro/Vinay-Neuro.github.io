@@ -1,0 +1,52 @@
+{{ partial "header.html" . }}
+
+<main class="tools-main">
+  <header class="tools-heading">
+    <p class="eyebrow">SOFTWARE / EXPERIMENTS / IDEAS</p>
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Description }}</p>
+  </header>
+
+  <ul class="tool-list">
+    {{ range .Params.tools }}
+      <li>
+        <article class="tool-card">
+          <div class="tool-card-top">
+            <div class="tool-intro">
+              <p class="eyebrow">{{ .category }}</p>
+              <h2>{{ .name }}</h2>
+              <div class="tool-summary">{{ .summary | markdownify }}</div>
+              <a class="button button-primary" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+                Explore the GitHub project <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <figure class="tool-photo">
+              <img src="{{ .image }}" alt="{{ .imageAlt }}" loading="lazy">
+              <figcaption>{{ .caption }}</figcaption>
+            </figure>
+          </div>
+
+          <div class="tool-details">
+            <section>
+              <p class="eyebrow">THE MOTIVATION</p>
+              <h3>It began with a network in Strasbourg.</h3>
+              {{ .motivation | markdownify }}
+            </section>
+            <section>
+              <p class="eyebrow">THE IDEA</p>
+              <h3>Keep the model visible.</h3>
+              {{ .howItWorks | markdownify }}
+            </section>
+          </div>
+          <aside class="tool-perspective">
+            <p class="eyebrow">A PERSONAL PERSPECTIVE</p>
+            {{ .perspective | markdownify }}
+          </aside>
+          <p class="tool-caveat">{{ .caveat }}</p>
+        </article>
+      </li>
+    {{ end }}
+  </ul>
+</main>
+
+{{ partial "footer.html" . }}

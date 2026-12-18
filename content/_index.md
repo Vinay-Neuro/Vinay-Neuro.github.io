@@ -1,5 +1,47 @@
 ---
-title: "Home"
+title: "Vinay Suresh | Neuroscience"
+description: "Neuroscience, computation, and the questions between them."
+hero:
+  eyebrow: "NEUROSCIENCE / COMPUTATION / CURIOSITY"
+  title: "How does the brain turn activity into thought?"
+  intro: "I'm Vinay Suresh. I work across computational and experimental neuroscience, exploring how neural systems represent information and how models and measurements can make those questions clearer."
+  image: "/images/vinay-oxford.jpg"
+  imageAlt: "Vinay Suresh in academic dress outside an Oxford college building."
+  caption: "Oxford — a milestone, and a starting point."
+interests:
+  - number: "01"
+    title: "Neural dynamics"
+    description: "How interactions among neurons give rise to rhythms, synchrony, and collective behaviour."
+  - number: "02"
+    title: "Working memory"
+    description: "How representations persist, update, and reorganise as new information arrives."
+  - number: "03"
+    title: "Tools for thinking"
+    description: "Building transparent, interactive ways to explore computational models."
+work:
+  - kind: "OPEN-SOURCE TOOL"
+    title: "SpikeNet Lab"
+    description: "A graph-driven environment for building and analysing spiking neural networks with Brian2."
+    link: "/my-tools/"
+    linkLabel: "Meet the project"
+  - kind: "CONCEPTS / NOTES"
+    title: "Brunel networks"
+    description: "Working notes on recurrent excitatory–inhibitory networks and emergent oscillations."
+    link: "/concepts/notes/brunel-networks/"
+    linkLabel: "Read the notes"
+moments:
+  - image: "/images/neuroscience-lab.jpg"
+    alt: "Vinay setting up an EEG cap on a mannequin head."
+    title: "Hands-on neuroscience"
+    caption: "Preparing an EEG setup"
+  - image: "/images/working-memory-poster.jpg"
+    alt: "Vinay beside a research poster on working-memory representations."
+    title: "Sharing research"
+    caption: "A working-memory project at Oxford"
+  - image: "/images/research-presentation.jpg"
+    alt: "Vinay presenting research on neural representations and working memory."
+    title: "Explaining the work"
+    caption: "Research is better when shared"
+closing:
+  image: "/images/quiet-architecture.jpg"
 ---
-
-Welcome to my neuroscience writing site.

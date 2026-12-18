@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta name="description" content="{{ .Description | default .Site.Params.Description }}">
+    <meta name="theme-color" content="#f6f5f1">
+
+    {{ if not .Site.Params.disableWebFonts }}
+      <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,500,600,700|Old+Standard+TT:400,700&display=swap" rel="stylesheet">
+    {{ end }}
+
+    <title>{{ if .IsHome }}{{ .Title }}{{ else if .Params.heading }}{{ .Params.heading }}{{ else }}{{ .Title }}{{ end }}</title>
+    <link rel="canonical" href="{{ .Permalink }}">
+    {{ partial "styles.html" . }}
+    <link rel="stylesheet" href="/css/site.css">
+
+    {{ range .AlternativeOutputFormats -}}
+      {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
+    {{ end -}}
+  </head>
+
+  <body class="{{ if .IsHome }}home-page{{ else if eq .Section "my-tools" }}tools-page{{ end }}">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-brand" href="/" aria-label="{{ .Site.Title }} home">
+          <span class="site-brand-mark" aria-hidden="true">V</span>
+          <span>{{ .Site.Title }}</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <ul>
+            {{ range .Site.Menus.main }}
+              <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+            {{ end }}
+          </ul>
+        </nav>
+      </div>
+    </header>
