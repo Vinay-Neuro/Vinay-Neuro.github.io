@@ -45,6 +45,21 @@
         <p>{{ . }}</p>
       {{ end }}
     </div>
+    <div class="thesis-feature">
+      <figure class="thesis-photo">
+        <img src="{{ .Params.research.thesis.image }}" alt="{{ .Params.research.thesis.imageAlt }}" loading="lazy">
+        <figcaption>
+          <span>{{ .Params.research.thesis.captionTitle }}</span>
+          <span>{{ .Params.research.thesis.caption }}</span>
+        </figcaption>
+      </figure>
+      <div class="thesis-recognition">
+        <p class="eyebrow">OXFORD MSc THESIS</p>
+        <h3>{{ .Params.research.thesis.title }}</h3>
+        <p>{{ .Params.research.thesis.recognition }}</p>
+        <a href="{{ .Params.research.thesis.link }}" target="_blank" rel="noopener noreferrer">Read the Oxford announcement <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
   </section>
 </main>
 

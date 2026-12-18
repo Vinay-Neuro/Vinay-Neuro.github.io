@@ -23,4 +23,12 @@ research:
   paragraphs:
     - "As a Doctoral Candidate and Research Scientist jointly appointed at the German Primate Center (DPZ) and University Medical Center Göttingen (UMG), I investigate how thalamocortical circuits—especially those involving the premotor cortex—support information processing and sensorimotor adaptation."
     - "Under Prof. Melanie Wilke (Cognitive Neurology Group) and Dr. Igor Kagan (Decision and Awareness Group), in the Cognitive Neuroscience Laboratory led by Prof. Stefan Treue, I combine awake non-human primate studies with clinical studies of stroke patients. At the Göttingen Graduate Center for Neurosciences (GGNB), I use electrophysiology, targeted circuit manipulations, and computational modelling during visuomotor tasks to understand how subcortical-cortical interactions support adaptive behaviour and cognition."
+  thesis:
+    image: "/images/neuroscience-lab.jpg"
+    imageAlt: "Vinay preparing an EEG cap on a mannequin head in a laboratory."
+    captionTitle: "My MSc thesis at Oxford"
+    caption: "Working-memory update task using EEG"
+    title: "Dynamics of neural geometry in working memory"
+    recognition: "I received a distinction for this thesis and the Best Viva Voce award for the Class of 2025–26."
+    link: "https://www.ndcn.ox.ac.uk/news/msc-clinical-and-therapeutic-neuroscience-prizes-announced-class-of-2025-26"
 ---
