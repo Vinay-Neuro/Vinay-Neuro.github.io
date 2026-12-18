@@ -259,8 +259,7 @@ html {
   margin-bottom: 12px;
 }
 
-.section-heading h2,
-.closing-copy h2 {
+.section-heading h2 {
   max-width: 720px;
   margin: 0;
   color: var(--ink);
@@ -297,174 +296,24 @@ html {
   font: 400 24px/1.2 var(--serif);
 }
 
-.interest-card p,
-.section-heading-row > p {
+.interest-card p {
   max-width: 345px;
   margin: 0;
   color: var(--muted);
   font: 400 13px/1.8 var(--sans);
 }
 
-.section-heading-row {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 32px;
-}
-
-.section-heading-row > p {
-  max-width: 300px;
-  padding-bottom: 4px;
-}
-
-.work-grid {
+.research-copy {
+  max-width: 1000px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 38px;
 }
 
-.work-card {
-  min-height: 230px;
-  padding: 29px 30px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  border: 1px solid var(--line);
-  background: rgba(255, 254, 250, .72);
-  color: var(--ink);
-  text-decoration: none;
-  transition: border-color .18s ease, transform .18s ease, background .18s ease;
-}
-
-.work-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(40, 102, 93, .5);
-  background: #fffefa;
-}
-
-.work-kind {
-  color: var(--accent);
-  font: 700 9px/1.4 var(--sans);
-  letter-spacing: .14em;
-}
-
-.work-card h3 {
-  margin: 21px 0 8px;
-  font: 400 31px/1.1 var(--serif);
-}
-
-.work-card p {
-  max-width: 440px;
+.research-copy p {
   margin: 0;
   color: var(--muted);
-  font: 400 13px/1.75 var(--sans);
-}
-
-.work-link {
-  margin-top: auto;
-  padding-top: 20px;
-  color: var(--accent);
-  font: 700 11px/1.4 var(--sans);
-}
-
-.work-link span {
-  margin-left: 5px;
-  color: inherit;
-}
-
-.home-moments {
-  padding-bottom: 86px;
-}
-
-.moments-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.moment-card {
-  margin: 0;
-}
-
-.moment-card img {
-  width: 100%;
-  height: 280px;
-  margin: 0;
-  display: block;
-  border-radius: 2px;
-  object-fit: cover;
-  object-position: center 40%;
-  filter: saturate(.82);
-}
-
-.moment-card figcaption {
-  padding-top: 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.moment-card figcaption span:first-child {
-  color: var(--ink);
-  font: 400 18px/1.3 var(--serif);
-}
-
-.moment-card figcaption span:last-child {
-  color: var(--muted);
-  font: 400 10px/1.6 var(--sans);
-  letter-spacing: .04em;
-}
-
-.home-closing {
-  min-height: 285px;
-  position: relative;
-  display: grid;
-  grid-template-columns: .75fr 1.25fr;
-  align-items: center;
-  overflow: hidden;
-  background: #e8ebe5;
-}
-
-.home-closing > img {
-  width: 100%;
-  height: 100%;
-  min-height: 285px;
-  margin: 0;
-  display: block;
-  object-fit: cover;
-  object-position: center 55%;
-  filter: saturate(.65);
-}
-
-.closing-copy {
-  padding: 42px clamp(28px, 6vw, 76px);
-}
-
-.closing-copy h2 {
-  font-size: clamp(30px, 3.4vw, 43px);
-}
-
-.closing-copy > p:not(.eyebrow) {
-  max-width: 470px;
-  margin: 15px 0;
-  color: var(--muted);
-  font: 400 13px/1.8 var(--sans);
-}
-
-.text-link {
-  display: inline-block;
-  padding: 8px 0;
-  color: var(--accent);
-  font: 700 12px/1.4 var(--sans);
-  text-decoration: none;
-}
-
-.text-link:hover {
-  color: var(--accent-dark);
-}
-
-.text-link span {
-  color: inherit;
+  font: 400 13px/1.85 var(--sans);
 }
 
 .tools-page {
@@ -723,8 +572,7 @@ html {
   }
 
   .interest-grid,
-  .work-grid,
-  .moments-grid,
+  .research-copy,
   .tool-details {
     grid-template-columns: 1fr;
   }
@@ -742,39 +590,6 @@ html {
 
   .interest-card h3 {
     margin-top: 13px;
-  }
-
-  .section-heading-row {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 11px;
-  }
-
-  .work-card {
-    min-height: 205px;
-    padding: 24px;
-  }
-
-  .moment-card img {
-    height: auto;
-    aspect-ratio: 4 / 3;
-  }
-
-  .moments-grid {
-    gap: 26px;
-  }
-
-  .home-closing {
-    grid-template-columns: 1fr;
-  }
-
-  .home-closing > img {
-    height: 210px;
-    min-height: 0;
-  }
-
-  .closing-copy {
-    padding: 28px 24px 32px;
   }
 
   .tools-main {
