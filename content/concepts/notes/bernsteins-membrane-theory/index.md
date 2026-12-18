@@ -392,7 +392,7 @@ Therefore, the actual resting membrane potential depends on:
 
 The GHK voltage equation provides a more realistic description:
 
-$$
+\[
 V_m=\frac{RT}{F}\ln
 \left(
 \frac{
@@ -401,7 +401,7 @@ P_K[K^+]_o+P_{Na}[Na^+]_o+P_{Cl}[Cl^-]_i
 P_K[K^+]_i+P_{Na}[Na^+]_i+P_{Cl}[Cl^-]_o
 }
 \right)
-$$
+\]
 
 Here, \(P\) represents the relative permeability of the membrane to each ion.
 
