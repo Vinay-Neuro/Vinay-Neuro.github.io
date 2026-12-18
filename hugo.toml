@@ -3,6 +3,13 @@ languageCode = 'en-us'
 title = 'Vinay Suresh'
 theme = 'black-and-light'
 
+[markup.goldmark.extensions.passthrough]
+  enable = true
+
+[markup.goldmark.extensions.passthrough.delimiters]
+  block = [['\[', '\]']]
+  inline = [['\(', '\)']]
+
 [params]
   siteHeading = "Neuroscience Notes"
   siteTagline = "Books, papers, talks, and reflections."
